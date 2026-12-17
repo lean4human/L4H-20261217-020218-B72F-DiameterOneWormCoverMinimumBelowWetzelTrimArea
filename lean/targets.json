@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-020218-B72F-DiameterOneWormCoverMinimumBelowWetzelTrimArea",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "97c38d8e795af509cf40c96a95ed18f43e43513d1c651dbc4e0cd1e724d202e1",
+      "source": {
+        "revision": "897a8e842719636635223c4a295c377f4223f8a8",
+        "path": "README.md",
+        "sha256": "c35dfbe102cc27a787943f4264be1f41ee58ef45c95f35cab4a60f27ae45985c",
+        "authors": [
+          "Chatchawan Panraksa",
+          "Wacharin Wichiramala"
+        ],
+        "locator": "Section 6.3, Open Problem 6.9, the strict comparison with the fifteen-degree trim, p. 20.",
+        "prior_credit": "Theorem 1.1 gives the fifteen-degree trim as a compact convex cover. Section 6.3 establishes that the trim has diameter one and that this class attains a least area."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is the least area attained by a compact convex cover of diameter exactly $1$ strictly less than the area of the fifteen-degree trim $H_{\\pi/12}$?",
+          "title": "A smaller diameter-one convex cover for Moser’s worm problem",
+          "value": "This tests whether the area of the proved trim can be strictly improved while keeping diameter one and allowing reflections of arcs."
+        },
+        "zh": {
+          "statement": "直径恰为 $1$ 的紧凸覆盖集所达到的最小面积，是否严格小于十五度裁剪集 $H_{\\pi/12}$ 的面积？",
+          "title": "莫泽蠕虫问题中面积更小的单位直径凸覆盖集",
+          "value": "本题检验在保持直径为一且允许反射的条件下，能否把面积严格降到已证裁剪集的面积以下。"
+        }
+      }
+    }
+  }
 }
